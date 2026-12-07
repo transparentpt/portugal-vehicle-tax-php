@@ -36,7 +36,8 @@ final class Client
      * ISV + IUC for a vehicle (single API call).
      *
      * @param array<string,scalar|bool|null> $query cc, co2, fuel, year, month, from_eu,
-     *        range_km, used, vehicle_type, particulas — all optional.
+     *        range_km, used, vehicle_type, particulas, co2_standard ('nedc'|'wltp' from the
+     *        COC; otherwise NEDC before 09/2018 registrations, WLTP from 09/2018) — all optional.
      * @return array<string,mixed> Decoded response: ['isv'=>[...], 'iuc'=>[...], 'source'=>..., 'disclaimer'=>...]
      * @throws \RuntimeException on transport error or non-200.
      */

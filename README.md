@@ -44,7 +44,9 @@ $tax->getTax(['fuel' => 'electric', 'year' => 2023]); // isv 0, iuc 0, exempt: t
 
 `cc`, `co2`, `fuel` (`petrol｜diesel｜electric｜phev｜hybrid｜lpg`), `year`, `month`, `from_eu`,
 `range_km`, `used`, `vehicle_type` (`passenger｜van_10｜commercial_15/50/100｜motorcycle｜
-autocaravana｜pesados_mercadorias｜pesados_passageiros`), `particulas`. All optional. Booleans
+autocaravana｜pesados_mercadorias｜pesados_passageiros`), `particulas`, `co2_standard`
+(`nedc｜wltp` from the COC; otherwise the registration date decides: NEDC before 09/2018,
+WLTP from 09/2018). All optional. Booleans
 are serialized as `true`/`false`.
 
 ### Options
